@@ -1,2 +1,7 @@
 class EspejoVidrio:
-    pass
+    def __init__(self, forma, alto, ancho, grosor, precio):
+        self.__forma = forma
+        self.__alto = alto
+        self.__ancho = ancho
+        self.__grosor = grosor
+        self.__precio = precio
