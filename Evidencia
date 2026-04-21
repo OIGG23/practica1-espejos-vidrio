@@ -40,3 +40,10 @@ class EspejoVidrio:
 
      def calcular_area(self):
         return self._alto * self._ancho
+
+    ## 2do metodo
+
+    def aumentar_precio(self, porcentaje):
+        self._precio += self._precio * (porcentaje / 100)
+
+    
