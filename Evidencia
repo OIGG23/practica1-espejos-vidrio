@@ -5,3 +5,9 @@ class EspejoVidrio:
         self.__ancho = ancho
         self.__grosor = grosor
         self.__precio = precio
+
+    def get_forma(self):
+        return self.__forma
+    
+    def set_forma(self,forma):
+        self.__forma = forma
