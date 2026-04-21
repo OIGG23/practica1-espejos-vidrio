@@ -35,3 +35,8 @@ class EspejoVidrio:
 
     def set_precio(self, precio):
         self.__precio = precio
+
+    ## 1er metodo
+
+     def calcular_area(self):
+        return self._alto * self._ancho
