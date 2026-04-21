@@ -46,4 +46,8 @@ class EspejoVidrio:
     def aumentar_precio(self, porcentaje):
         self._precio += self._precio * (porcentaje / 100)
 
-    
+
+    ## Metodo Info
+
+    def info(self):
+        return f"Espejo {self._forma}, {self.alto}x{self.ancho} cm, grosor {self.grosor} mm, precio ${self._precio}"
