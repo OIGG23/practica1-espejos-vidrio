@@ -24,7 +24,7 @@ class EspejoVidrio:
     def set_ancho(self, ancho):
         self.__ancho = ancho
 
-     def get_grosor(self):
+    def get_grosor(self):
         return self.__grosor
 
     def set_grosor(self, grosor):
@@ -36,18 +36,11 @@ class EspejoVidrio:
     def set_precio(self, precio):
         self.__precio = precio
 
-    ## 1er metodo
-
-     def calcular_area(self):
-        return self._alto * self._ancho
-
-    ## 2do metodo
+    def calcular_area(self):
+        return self.__alto * self.__ancho
 
     def aumentar_precio(self, porcentaje):
-        self._precio += self._precio * (porcentaje / 100)
-
-
-    ## Metodo Info
+        self.__recio += self.__precio * (porcentaje / 100)
 
     def info(self):
-        return f"Espejo {self._forma}, {self.alto}x{self.ancho} cm, grosor {self.grosor} mm, precio ${self._precio}"
+        return f"Espejo {self.__forma}, {self.__alto}x{self.__ancho} cm, grosor {self.__grosor} mm, precio ${self.__precio}"
